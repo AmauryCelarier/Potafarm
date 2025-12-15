@@ -1,0 +1,313 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1966062166331360896
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7440702548629504351}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Cauliflower_Step_03
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+--- !u!1 &1696083333630999505 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+  m_PrefabInstance: {fileID: 1966062166331360896}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2072326955217805675 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bdd1a9a4479330a448be5e90e185d72b, type: 3}
+  m_PrefabInstance: {fileID: 1966062166331360896}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5451829622658886365
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2855762715201204536, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_Name
+      value: Cauliflower
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -28.752335
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.28769594
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.48011
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: ripeModel
+      value: 
+      objectReference: {fileID: 1696083333630999505}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: seedModel
+      value: 
+      objectReference: {fileID: 6714282098355751576}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToRipe
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: youngModel
+      value: 
+      objectReference: {fileID: 5150540671837135963}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToYoung
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: harvestValue
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: penaltyValue
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToExplode
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: vegetableType
+      value: Cauliflower
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 4598462001353278560, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    - {fileID: 6925119819235433406, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    - {fileID: 3517486415430357380, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6225728759215034402}
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5490369391478292193}
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2072326955217805675}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+--- !u!4 &7440702548629504351 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+  m_PrefabInstance: {fileID: 5451829622658886365}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5456969264185530634
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7440702548629504351}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Cauliflower_Step_02
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+--- !u!1 &5150540671837135963 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+  m_PrefabInstance: {fileID: 5456969264185530634}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5490369391478292193 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b0462e9e00b360e42bdbd88f3dafd2bd, type: 3}
+  m_PrefabInstance: {fileID: 5456969264185530634}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5903236351130564553
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7440702548629504351}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Cauliflower_Step_01
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+--- !u!4 &6225728759215034402 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+  m_PrefabInstance: {fileID: 5903236351130564553}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6714282098355751576 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 686f69046c3c0094593e583ccd7cfc2a, type: 3}
+  m_PrefabInstance: {fileID: 5903236351130564553}
+  m_PrefabAsset: {fileID: 0}

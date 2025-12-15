@@ -1,0 +1,313 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3874930089019495960
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8203612304476621744}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Broccoli_Step_02
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+--- !u!4 &3624339006764331507 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+  m_PrefabInstance: {fileID: 3874930089019495960}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4109514539554827081 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 19e82168d5eeac048bcb9f0491b3b673, type: 3}
+  m_PrefabInstance: {fileID: 3874930089019495960}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5948720296962757623
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8203612304476621744}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Broccoli_Step_03
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+--- !u!4 &6126198323606090780 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+  m_PrefabInstance: {fileID: 5948720296962757623}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6795773809960038054 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 69e3acbde25d7c949b469567be45bd39, type: 3}
+  m_PrefabInstance: {fileID: 5948720296962757623}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6715834952395874354
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2855762715201204536, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_Name
+      value: Broccoli
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.957283
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.057680458
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.929777
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: ripeModel
+      value: 
+      objectReference: {fileID: 6795773809960038054}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: seedModel
+      value: 
+      objectReference: {fileID: 7025952634150065691}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToRipe
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: youngModel
+      value: 
+      objectReference: {fileID: 4109514539554827081}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToYoung
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: harvestValue
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: penaltyValue
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: timeToExplode
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235187173450859607, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      propertyPath: vegetableType
+      value: Broccoli
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 4598462001353278560, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    - {fileID: 6925119819235433406, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    - {fileID: 3517486415430357380, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7695211534167592097}
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3624339006764331507}
+    - targetCorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6126198323606090780}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+--- !u!4 &8203612304476621744 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3236511035136355202, guid: d040ca5ac4fddb84abe11dd424f06dd1, type: 3}
+  m_PrefabInstance: {fileID: 6715834952395874354}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7872392633483602762
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8203612304476621744}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+      propertyPath: m_Name
+      value: Farm_Crop_Broccoli_Step_01
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+--- !u!1 &7025952634150065691 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+  m_PrefabInstance: {fileID: 7872392633483602762}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7695211534167592097 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5d9a2119fe1ba5f4c99b24ccff0d4e7e, type: 3}
+  m_PrefabInstance: {fileID: 7872392633483602762}
+  m_PrefabAsset: {fileID: 0}

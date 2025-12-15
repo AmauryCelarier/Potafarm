@@ -1,0 +1,30 @@
+# Dossiers générés automatiquement par l'éditeur
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools/
+/Assets/StreamingAssets/
+
+# Fichiers de log et de cache
+/[Ll]ogs/
+/[Cc]ache/
+/.vscode/
+.vs/
+
+# Fichiers de solution et projet IDE (Visual Studio / Rider)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.meta
+*.unityhost
+*.xcuserstate
+[Pp]rogam*
