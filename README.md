@@ -39,7 +39,7 @@ Ce projet est conçu avec une architecture modulaire pour illustrer la propreté
 
 1.  Cloner ce dépôt Git.
 2.  Ouvrir le projet dans **Unity 6000.2.8f1**.
-3.  Ouvrir la scène `Assets/Scenes/[Nom de la Scène Principale]`.
+3.  Ouvrir la scène `Assets/Scenes/Menu`.
 4.  Lancer le jeu.
 
 ---
