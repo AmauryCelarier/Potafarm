@@ -38,7 +38,7 @@ Ce projet est conçu avec une architecture modulaire pour illustrer la propreté
 ## ⚙️ Installation et Démarrage
 
 1.  Cloner ce dépôt Git.
-2.  Ouvrir le projet dans **Unity [Version utilisée, ex: 2022.3.17f1]**.
+2.  Ouvrir le projet dans **Unity 6000.2.8f1**.
 3.  Ouvrir la scène `Assets/Scenes/[Nom de la Scène Principale]`.
 4.  Lancer le jeu.
 
