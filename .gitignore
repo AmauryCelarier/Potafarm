@@ -24,7 +24,6 @@
 *.booproj
 *.svd
 *.pdb
-*.meta
 *.unityhost
 *.xcuserstate
 [Pp]rogam*
